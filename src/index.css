@@ -93,15 +93,6 @@ footer,
   letter-spacing: -0.9px;
   gap: 9px;
 }
-.logo svg {
-  background: var(--accent);
-  color: #041123;
-  width: 32px;
-  height: 32px;
-  padding: 4px;
-  border-radius: 9px;
-  stroke-width: 3;
-}
 nav {
   margin: auto;
   gap: clamp(18px, 2.6vw, 42px);
@@ -605,9 +596,9 @@ footer {
     font-size: 17px;
     gap: 6px;
   }
-  .logo svg {
-    width: 26px;
-    height: 26px;
+  .logo img {
+    width: 30px;
+    height: 30px;
   }
   .lang svg {
     display: none;

@@ -3,7 +3,6 @@ import {
   ArrowDown,
   ArrowUpRight,
   ArrowUp,
-  Terminal,
   Menu,
   X,
   Mail,
@@ -120,7 +119,7 @@ function App() {
       <header>
         <div className="wrap bar">
           <a className="logo" href="#home" onClick={() => setMenu(false)}>
-            <Terminal />
+            <img src="/logo.svg" width="40" height="40" alt="" />
             lucastran05
           </a>
           <nav className={menu ? 'shown' : ''}>
