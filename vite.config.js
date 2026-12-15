@@ -4,7 +4,7 @@ import { copyFileSync, existsSync, statSync } from 'node:fs'
 import { execFileSync } from 'node:child_process'
 import { fileURLToPath } from 'node:url'
 
-const name = 'CV-DevOps-Intern.html'
+const name = 'CV.html'
 const source = fileURLToPath(new URL('../' + name, import.meta.url))
 const target = fileURLToPath(new URL('./public/' + name, import.meta.url))
 const pdf = 'Tran-Quoc-Cuong-DevOps-Intern.pdf'

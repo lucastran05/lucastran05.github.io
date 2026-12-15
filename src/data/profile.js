@@ -1,4 +1,4 @@
-export const cv = './CV-DevOps-Intern.html'
+export const cv = './CV.html'
 export const email = 'trancuong13112005@gmail.com'
 export const github = 'https://github.com/lucastran05'
 export const linkedin = 'https://www.linkedin.com/in/tran-quoc-cuong-b4a72730a/'

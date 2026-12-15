@@ -7,7 +7,7 @@ folder = Path(__file__).resolve().parent.parent
 with sync_playwright() as playwright:
     browser = playwright.chromium.launch(channel="chrome")
     page = browser.new_page()
-    page.goto((folder / "CV-DevOps-Intern.html").as_uri())
+    page.goto((folder / "CV.html").as_uri())
     filename = page.locator(".download").get_attribute("download")
     pdf = page.pdf(path=folder / filename, prefer_css_page_size=True, print_background=True)
     browser.close()

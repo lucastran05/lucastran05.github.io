@@ -4,8 +4,8 @@ English and Vietnamese portfolio built with Vite and React.
 
 ## HTML CV
 
-The View CV link opens `public/CV-DevOps-Intern.html`. Vite copies the original
-from `../CV-DevOps-Intern.html` at startup and build time, and watches it during
+The View CV link opens `public/CV.html`. Vite copies the original
+from `../CV.html` at startup and build time, and watches it during
 development. When the original HTML changes, Vite runs `export_cv.py` with
 Python, Playwright and Chrome to refresh the PDF and the local offline download
 helper. Keep the generated helper beside the original HTML for file URLs.
